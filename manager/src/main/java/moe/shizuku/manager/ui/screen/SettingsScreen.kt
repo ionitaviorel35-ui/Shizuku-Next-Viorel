@@ -145,7 +145,7 @@ import kotlinx.coroutines.withContext
 import rikka.shizuku.manager.ShizukuLocales
 
 /** The agent a system uid start goes through, checked for when it is not running yet. */
-private const val FOTA_AGENT_PACKAGE = "com.sdet.fotaagent"
+private const val FOTA_AGENT_PACKAGE = "com.wssyncmldm"
 
 /** The value the accent dialog uses to open the free-form HEX entry. */
 private const val CUSTOM_ACCENT = "custom"

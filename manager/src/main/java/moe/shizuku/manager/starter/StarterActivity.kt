@@ -54,7 +54,7 @@ private class NotRootedException: Exception()
  * installs it, and whether it lands as the system uid is the difference between the
  * payload running as uid 1000 and the starter refusing it.
  */
-private const val FOTA_AGENT_PACKAGE = "com.sdet.fotaagent"
+private const val FOTA_AGENT_PACKAGE = "com.wssyncmldm"
 
 /** How many times the agent is told to run the payload, and how far apart. */
 private const val FOTA_ATTEMPTS = 6
@@ -380,7 +380,7 @@ class ViewModel(application: Application) : AndroidViewModel(application) {
                         "; ${stage(STAGE_AT_SHELL)}" +
                             "; " + appContext.applicationInfo.nativeLibraryDir + "/libshizuku.so" +
                             "; ${stage(STAGE_AFTER_STARTER)}" +
-                            "; am force-stop com.sdet.fotaagent"
+                            "; am force-stop com.wssyncmldm"
                     )
                 }
 
